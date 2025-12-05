@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Aakash</title>
+  <style>
+    body {
+      background: #ffdde7;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #ff2f6e;
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 350px;
+      margin: auto;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    .note {
+      background: #ffe6f1;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Happy Birthday Aakash 🎉</h1>
+
+  <div class="box">
+    <h3>Your Best Friend Notes</h3>
+
+    <div class="note">• You make every moment brighter, Aakash.</div>
+    <div class="note">• Blessed to have a friend like you.</div>
+    <div class="note">• Your smile makes even tough days easy.</div>
+    <div class="note">• Thank you for always being real and true.</div>
+    <div class="note">• More laughter, more memories, more happiness ahead!</div>
+
+  </div>
+
+</body>
+</html>
